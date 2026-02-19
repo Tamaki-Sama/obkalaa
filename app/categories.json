@@ -1,0 +1,16 @@
+{
+    "categories": [
+        { "id": 1, "name": "first category", "image": null, "search": "first_cat", "description": "first category used in project." },
+        { "id": 2, "name": "Phones", "image": null, "search": "phones", "description": "explore phones." },
+        { "id": 3, "name": "Laptops", "image": null, "search": "laptps", "description": "good laptops." },
+        { "id": 4, "name": "Books", "image": null, "search": "books", "description": "books." },
+        { "id": 5, "name": "first category", "image": null, "search": "first_cat", "description": "first category used in project." },
+        { "id": 6, "name": "Phones", "image": null, "search": "phones", "description": "explore phones." },
+        { "id": 7, "name": "Laptops", "image": null, "search": "laptps", "description": "good laptops." },
+        { "id": 8, "name": "Books", "image": null, "search": "books", "description": "books." },
+        { "id": 9, "name": "first category", "image": null, "search": "first_cat", "description": "first category used in project." },
+        { "id": 10, "name": "Phones", "image": null, "search": "phones", "description": "explore phones." },
+        { "id": 11, "name": "Laptops", "image": null, "search": "laptps", "description": "good laptops." },
+        { "id": 12, "name": "Books", "image": null, "search": "books", "description": "books." }
+    ]
+}
