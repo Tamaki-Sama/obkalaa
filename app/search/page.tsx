@@ -5,20 +5,34 @@ import { Suspense } from 'react'
 export default async function Page({ searchParams } : { searchParams: SearchParams }) {
     const { categories } = await import('@/app/categories.json')
     return (
-        
-        <section className='item-list flex justify-between gap-2 flex-col'>
-            <Form action='search'>
-                search between items <br />
-                <input name="query" className='white-input' /> <br />
-                <select name="category" id="f">
-                        <Suspense>{categories.map(c => <option key={`${c.id}`} value={c.search} label={c.name} />)}</Suspense>
-                </select> <br />
-                <button type='submit'>search</button>
-            </Form>
-            <Suspense>
-                <Search searchParams={searchParams} />
-            </Suspense>
-            
+        <section className='max-w-6xl mx-auto'>
+            <div className='item-list'>
+                <Form action='search' className="mb-8">
+                    <h2 className="mb-4">Search between items</h2>
+                    <label htmlFor="query">Search query:</label>
+                    <input 
+                        name="query" 
+                        id="query"
+                        className='white-input' 
+                        placeholder="Enter search term..."
+                    />
+                    <label htmlFor="category">Category:</label>
+                    <select name="category" id="category">
+                        <option value="">All Categories</option>
+                        <Suspense>
+                            {categories.map(c => (
+                                <option key={`${c.id}`} value={c.search}>
+                                    {c.name}
+                                </option>
+                            ))}
+                        </Suspense>
+                    </select>
+                    <button type='submit' className="w-full md:w-auto">Search</button>
+                </Form>
+                <Suspense>
+                    <Search searchParams={searchParams} />
+                </Suspense>
+            </div>
         </section>
     )
 }

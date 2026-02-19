@@ -7,13 +7,14 @@ type User = {
 type Item = {
     id: ID,
     name: string,
+    price: number,
     images: string[],
     categories: string[],
     available: boolean | number,
     description: string,
     search: string
     comments: ID[],
-    sellerId: ID,
+    sellerId?: ID,
 }
 type CommentObject = {
     id: ID,
@@ -27,5 +28,11 @@ type Category = {
     search: string,
     description: string
 }
-
-type ID = number | string;
+type CartItem = {
+    id: ID,
+    name: string,
+    price: number,
+    quantity: number,
+    image?: string
+}
+type ID = number;

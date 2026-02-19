@@ -1,16 +1,20 @@
 {
     "categories": [
-        { "id": 1, "name": "first category", "image": null, "search": "first_cat", "description": "first category used in project." },
-        { "id": 2, "name": "Phones", "image": null, "search": "phones", "description": "explore phones." },
-        { "id": 3, "name": "Laptops", "image": null, "search": "laptps", "description": "good laptops." },
-        { "id": 4, "name": "Books", "image": null, "search": "books", "description": "books." },
-        { "id": 5, "name": "first category", "image": null, "search": "first_cat", "description": "first category used in project." },
-        { "id": 6, "name": "Phones", "image": null, "search": "phones", "description": "explore phones." },
-        { "id": 7, "name": "Laptops", "image": null, "search": "laptps", "description": "good laptops." },
-        { "id": 8, "name": "Books", "image": null, "search": "books", "description": "books." },
-        { "id": 9, "name": "first category", "image": null, "search": "first_cat", "description": "first category used in project." },
-        { "id": 10, "name": "Phones", "image": null, "search": "phones", "description": "explore phones." },
-        { "id": 11, "name": "Laptops", "image": null, "search": "laptps", "description": "good laptops." },
-        { "id": 12, "name": "Books", "image": null, "search": "books", "description": "books." }
+        { "id": 1, "name": "Smartphones", "image": null, "search": "phones", "description": "Latest mobile devices." },
+        { "id": 2, "name": "Laptops", "image": null, "search": "laptops", "description": "High-performance computing." },
+        { "id": 3, "name": "Audio", "image": null, "search": "audio", "description": "Headphones and speakers." },
+        { "id": 4, "name": "Wearables", "image": null, "search": "wearables", "description": "Smartwatches and fitness trackers." },
+        { "id": 5, "name": "Accessories", "image": null, "search": "acc", "description": "Cables, chargers, and more." },
+        { "id": 6, "name": "Cameras", "image": null, "search": "cameras", "description": "DSLR and Mirrorless cameras." },
+        { "id": 7, "name": "Gaming", "image": null, "search": "gaming", "description": "Consoles and PC gaming gear." },
+        { "id": 8, "name": "Storage", "image": null, "search": "storage", "description": "SSDs and External drives." },
+        { "id": 9, "name": "Monitors", "image": null, "search": "monitors", "description": "4K and Ultra-wide screens." },
+        { "id": 10, "name": "Networking", "image": null, "search": "network", "description": "Routers and modems." },
+        { "id": 11, "name": "Tablets", "image": null, "search": "tablets", "description": "Portable touch devices." },
+        { "id": 12, "name": "Software", "image": null, "search": "software", "description": "OS and utility apps." },
+        { "id": 13, "name": "Office", "image": null, "search": "office", "description": "Printers and office supplies." },
+        { "id": 14, "name": "Components", "image": null, "search": "parts", "description": "CPUs, GPUs, and RAM." },
+        { "id": 15, "name": "Books", "image": null, "search": "books", "description": "Technical and fiction books." },
+        { "id": 16, "name": "سایر وسایل", "image": null, "search": "others", "description": "دسته بندی ویژه." }        
     ]
 }
