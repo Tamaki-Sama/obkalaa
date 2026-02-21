@@ -54,7 +54,6 @@
         { "id": 52, "name": "Noctua NH-D15", "images": ["https://picsum.photos/200/300?random=52"], "categories": ["parts"], "available": 15, "description": "Top-tier air cooler for CPUs.", "comments": [], "sellerId": 111, "search": "noctua_d15", "price": 5800000 },
         { "id": 53, "name": "Adata XPG 2TB NVMe", "images": ["https://picsum.photos/200/300?random=53"], "categories": ["storage"], "available": 35, "description": "High performance gaming SSD.", "comments": [], "sellerId": 108, "search": "adata_ssd", "price": 8500000 },
         { "id": 54, "name": "Crucial P3 1TB", "images": ["https://picsum.photos/200/300?random=54"], "categories": ["storage"], "available": 55, "description": "Affordable Gen3 NVMe storage.", "comments": [], "sellerId": 108, "search": "crucial_p3", "price": 4200000 },
-        { "id": 55, "name": "HyperX QuadCast S", "images": ["https://picsum.photos/200/300?random=55"], "categories": ["audio", "gaming"], "available": 12, "description": "USB microphone with RGB lighting.", "comments": [], "sellerId": 107, "search": "hyperx_mic", "price": 8900000 },
-        { "id": 56, "name": "26", "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNbJAEhsp1qUFh-DoXJnK5RYj7odcaaNfsZg&s"], "categories": ["others"], "available": 12, "description": "بیست و شیش تا ک.یر", "comments": [], "sellerId": 107, "search": "bisse_shish", "price": 1000000000 }
+        { "id": 55, "name": "HyperX QuadCast S", "images": ["https://picsum.photos/200/300?random=55"], "categories": ["audio", "gaming"], "available": 12, "description": "USB microphone with RGB lighting.", "comments": [], "sellerId": 107, "search": "hyperx_mic", "price": 8900000 }
     ]
 }

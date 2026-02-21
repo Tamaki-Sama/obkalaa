@@ -1,6 +1,6 @@
 export default function Category(category: Category) {
     return (
-        <a href={`/search?query=%20&category=${category.search}`} className="block">
+        <a href={`/search?category=${category.search}`} className="block">
             <div className="item">
                 <h3 className="item-title black">{category.name}</h3>
                 <img 

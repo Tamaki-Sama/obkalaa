@@ -1,4 +1,5 @@
 import AddToCart from '@/app/context/add-to-cart-btn'
+import { Suspense } from 'react'
 export default async function Page({
     params
 }: {
@@ -37,7 +38,7 @@ function Info({item}:{item: Item}) {
                     </span>
                 ))}
             </div>
-            <h4 className="mb-4">{item.description}</h4>
+            <h4 className="" style={{color: 'red'}}>{item.price.toLocaleString('fa-IR')}</h4>
             {item.images && item.images.length > 0 && (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
                     {item.images.map((src, idx) => src && (
@@ -51,12 +52,15 @@ function Info({item}:{item: Item}) {
                     ))}
                 </div>
             )}
-
+            <h4 className="mb-4">{item.description}</h4>
             <div className="mt-6">
                 <h4 className={item.available ? 'text-success' : 'text-warning'}>
                     {item.available ? `موجود (${item.available})` : 'ناموجود'}
                 </h4>
-                {item.available && <AddToCart item={{id: item.id, price: item.price, name: item.name}}/>}
+                <Suspense>
+                    {item.available && <AddToCart item={{id: item.id, price: item.price, name: item.name}}/>}
+                </Suspense>
+                
             </div>
         </div>
     )

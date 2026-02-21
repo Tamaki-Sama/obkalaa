@@ -8,12 +8,22 @@ interface CartContextType {
     updateQuantity: (id: number, quantity: number) => void
     clearCart: () => void
     total: number
-  }
+}
   
 const CartContext = createContext<CartContextType | undefined>(undefined);
   
 export const CartProvider = ({ children }: { children: ReactNode }) => {
-    const [items, setItems] = useState<CartItem[]>([])
+    const [items, setItems] = useState<CartItem[]>(() => {
+        if (typeof window !== 'undefined') {
+            if (JSON.parse(localStorage.getItem('cart')!)) {
+                return JSON.parse(localStorage.getItem('cart')!)
+            }
+        }
+        return [];
+    })
+    useEffect(() => {
+        localStorage.setItem('cart', JSON.stringify(items))
+    }, [items])
     const [total, setTotal] = useState(0)
 
     useEffect(() => {

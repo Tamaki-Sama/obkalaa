@@ -21,7 +21,7 @@ export const SearchItem = async ({ i } : { i: Item }) => (
             <h4 className={`mt-2 ${i.available ? 'text-success' : 'text-warning'}`}>
                 {i.available ? `موجود (${i.available})` : 'ناموجود'}
             </h4>
-            <h5>{i.price}تومان</h5>
+            <h5>{i.price.toLocaleString('fa-IR')}تومان</h5>
         </div>
     </a>
 )
@@ -30,17 +30,22 @@ export const Search = async ({ searchParams } : { searchParams: SearchParams }) 
     const searchParamsResolved = await searchParams
     const query = searchParamsResolved.query as string | undefined
     const category = searchParamsResolved.category as string | undefined
-    
-    if (!query) {
-        return <p className="text-center text-gray-500 mt-8">Enter a search term to find items</p>
-    }
-    
-    const filteredData = data.filter(d => {
-        const matchesQuery = !query || d.name.toLowerCase().includes(query.toLowerCase())
+    const sort = searchParamsResolved.sort as string | undefined
+    let filteredData = data.filter(d => {
+        const matchesQuery = !query || query=='' || (d.name.toLowerCase().includes(query.toLowerCase()))
         const matchesCategory = !category || d.categories.includes(category)
-        return matchesQuery && matchesCategory
+        const avail = !searchParamsResolved.availabe || d.available
+        return matchesQuery && matchesCategory && avail
     })
-    
+    if (sort == 'name') {
+        filteredData = filteredData//.sort((a, b) => a-b )
+    }
+    if (sort == 'price') {
+        filteredData = filteredData.sort((a,b) => b.price-a.price)
+    }
+    if (searchParamsResolved.a_d == 'deascend') {
+        filteredData.reverse()
+    }
     return (
         <div className="mt-8">
             <h3 className="mb-4">
