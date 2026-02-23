@@ -2,7 +2,7 @@ import Link from "next/link"
 
 const Page = () => ( 
   <section className="max-w-4xl mx-auto">
-    <h2 className="text-center mb-8">obkalaa</h2>
+    <h2 className="text-center mb-8">sand-kalaa</h2>
     <ul className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
       <Link href='/categories'><li className="hover:shadow-md transition-shadow">
         <h3>دسته بندی ها</h3>
